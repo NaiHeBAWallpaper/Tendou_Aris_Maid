@@ -1,3 +1,5 @@
+![Tendou Aris (Maid) wallpaper preview](assets/loading.jpg)
+
 # Tendou Aris (Maid)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
